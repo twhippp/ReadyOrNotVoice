@@ -1,0 +1,6 @@
+faster-whisper
+openai-whisper
+sounddevice
+soundfile
+numpy
+psutil

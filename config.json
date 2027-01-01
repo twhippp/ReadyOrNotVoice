@@ -1,0 +1,70 @@
+{
+  "game": {
+    "name_contains": "ReadyOrNot",
+    "only_when_game_focused": true,
+    "mic_from_game_settings": true,
+    "game_user_settings": "%LOCALAPPDATA%/ReadyOrNot/Saved/Config/Windows/GameUserSettings.ini"
+  },
+  "audio": {
+    "device": "auto",
+    "frame_ms": 30,
+    "speech_start_db": -38.0,
+    "speech_end_db": -45.0,
+    "min_speech_ms": 350,
+    "trailing_silence_ms": 350,
+    "max_utterance_ms": 9000,
+    "pre_roll_ms": 300,
+    "noise_margin_start_db": 9.0,
+    "noise_margin_end_db": 5.0
+  },
+  "whisper": {
+    "model": "base.en",
+    "fallback_model": "base",
+    "engine": "auto",
+    "compute_type": "int8",
+    "cpu_threads": 8,
+    "tail_pad_ms": 100,
+    "language": "en",
+    "beam_size": 1,
+    "initial_prompt": "Ready or Not squad commands. Blue team, stack up on the left side of the door. Red team, breach with a kick and a flashbang. Gold team, open the door and clear with a stinger. Everybody fall in on me in single file. Mirror under the door. Wedge the door. Pick the lock. Disarm the trap. Slice the pie. Move up and cover me. Hold position. Deploy a flashbang. Deploy CS gas. Deploy a shield. Search the area. Restrain him. Turn around. Move to the exit. Collect the evidence. Freeze, hands up, get on the ground."
+  },
+  "state_reader": {
+    "enabled": true,
+    "process_pattern": "",
+    "transition_timeout_ms": 1000,
+    "poll_ms": 10,
+    "early_open": false
+  },
+  "keys": {
+    "menu_open": "mouse3",
+    "use_or_yell": "f",
+    "teams": {
+      "gold": "f5",
+      "blue": "f6",
+      "red": "f7"
+    },
+    "numbers": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9"
+    }
+  },
+  "timing": {
+    "key_hold_ms": 40,
+    "between_keys_ms": 130,
+    "team_to_menu_ms": 80,
+    "between_actions_ms": 350,
+    "adaptive_gap": {
+      "enabled": true,
+      "frames": 4,
+      "min_ms": 60,
+      "max_ms": 220
+    }
+  }
+}

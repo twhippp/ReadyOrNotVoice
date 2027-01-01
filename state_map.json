@@ -1,0 +1,290 @@
+{
+ "source": "Derived from VoiceReady config/memory_map.json (MIT License, Copyright (c) 2026 Giorgi Samukashvili)",
+ "processNamePattern": "ReadyOrNot*-Win64-Shipping*",
+ "reflection": {
+  "namePoolSignatures": [
+   {
+    "pattern": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? C6 05 ?? ?? ?? ?? 01 0F 10",
+    "displacementOffset": 3,
+    "instructionEndOffset": 7
+   }
+  ],
+  "gWorldSignatures": [
+   {
+    "pattern": "48 8B 1D ?? ?? ?? ?? 48 85 DB 74 ?? 41 B0 01",
+    "displacementOffset": 3,
+    "instructionEndOffset": 7
+   }
+  ],
+  "menuOpenPath": "OwningGameInstance.LocalPlayers[0].PlayerController.AcknowledgedPawn.bIsSwatCommandOpen",
+  "escapeMenuOpenPath": "OwningGameInstance.LocalPlayers[0].PlayerController.PauseMenu.PauseMenu.bIsActive",
+  "commandPagePath": "OwningGameInstance.LocalPlayers[0].PlayerController.AcknowledgedPawn.SwatCommandWidget.ActiveCommandPage",
+  "parentCommandsPath": "OwningGameInstance.LocalPlayers[0].PlayerController.AcknowledgedPawn.SwatCommandWidget.ParentCommands",
+  "commandTypeField": "CommandType"
+ },
+ "states": [
+  {
+   "name": "EscapeMenu",
+   "aliases": [],
+   "commandPages": []
+  },
+  {
+   "name": "GameplayNoMenu",
+   "aliases": [],
+   "commandPages": []
+  },
+  {
+   "name": "BlankMenu",
+   "aliases": [],
+   "commandPages": []
+  },
+  {
+   "name": "InteractionPrompt",
+   "aliases": [],
+   "commandPages": []
+  },
+  {
+   "name": "DoorCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "None|StackUp",
+     "None",
+     "None",
+     "None",
+     "DeployMirrorgun",
+     "DeployDoorJam|RemoveDoorJam",
+     "Cover",
+     "OpenDoor|CloseDoor"
+    ],
+    [
+     "None|StackUp",
+     "PickLock",
+     "None",
+     "None",
+     "DeployMirrorgun",
+     "DeployDoorJam|RemoveDoorJam",
+     "Cover",
+     "OpenDoor|CloseDoor"
+    ]
+   ]
+  },
+  {
+   "name": "TrappedDoorCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "None|StackUp",
+     "None",
+     "None",
+     "None",
+     "DeployMirrorgun",
+     "DisarmTrap",
+     "DeployDoorJam|RemoveDoorJam",
+     "Cover",
+     "OpenDoor|CloseDoor"
+    ]
+   ]
+  },
+  {
+   "name": "DoorwayCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "StackUp|None",
+     "None",
+     "None",
+     "None",
+     "Cover"
+    ]
+   ],
+   "submenu": false
+  },
+  {
+   "name": "ThroughOpeningCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "None",
+     "None"
+    ]
+   ]
+  },
+  {
+   "name": "SharedFormationSubmenu",
+   "aliases": [
+    "DoorStackUpSubmenu",
+    "GroundFallInSubmenu"
+   ],
+   "commandPages": [
+    [
+     "StackUpSplit",
+     "StackUpLeft",
+     "StackUpRight",
+     "StackUp"
+    ],
+    [
+     "FallIn_Snake",
+     "FallIn_HalfSnake",
+     "FallIn_Diamond",
+     "FallIn_Flock"
+    ]
+   ]
+  },
+  {
+   "name": "DoorOpenSubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "*Clear",
+     "*ClearFlashbang",
+     "*ClearStinger",
+     "*ClearCSGas",
+     "*Clear9Bang",
+     "*ClearLauncher",
+     "*ClearLeader"
+    ]
+   ]
+  },
+  {
+   "name": "SharedBreachLikeSubmenu",
+   "aliases": [
+    "DoorBreachSubmenu",
+    "ThroughOpeningDoorwaySubmenu"
+   ],
+   "commandPages": [
+    [
+     "None",
+     "None",
+     "None",
+     "None",
+     "None"
+    ],
+    [
+     "StackUp|None",
+     "None",
+     "None",
+     "None",
+     "Cover"
+    ]
+   ]
+  },
+  {
+   "name": "DoorScanSubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "Slide",
+     "Slice",
+     "Snap"
+    ]
+   ]
+  },
+  {
+   "name": "GroundCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "MoveTo",
+     "None",
+     "Cover",
+     "Hold",
+     "None",
+     "SearchAndSecureRoom|SearchAndSecure"
+    ]
+   ]
+  },
+  {
+   "name": "GroundDeploySubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "DeployFlashbang",
+     "DeployStinger",
+     "DeployCSGas",
+     "Deploy9Bang",
+     "DeployChemlight",
+     "DeployShield"
+    ]
+   ]
+  },
+  {
+   "name": "CivilianSuspectCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "DoArrestTarget",
+     "None",
+     "None",
+     "TurnAround_Individual",
+     "MoveTo_Exit_Individual"
+    ]
+   ]
+  },
+  {
+   "name": "CivilianSuspectMoveSubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "MoveTo_Individual",
+     "MoveTo_MyPosition_Individual",
+     "MoveTo_Stop_Individual"
+    ]
+   ]
+  },
+  {
+   "name": "IndividualSwatCommandMenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "None",
+     "None",
+     "None",
+     "SearchAndSecureRoom_Individual"
+    ],
+    [
+     "None",
+     "None",
+     "None",
+     "SearchAndSecureRoom_Individual",
+     "DeployShield|HolsterShield"
+    ]
+   ]
+  },
+  {
+   "name": "IndividualSwatMoveSubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "MoveTo_Individual",
+     "MoveToAndBack_Individual"
+    ]
+   ]
+  },
+  {
+   "name": "IndividualSwatFocusSubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "Focus_Individual",
+     "Focus_MyPosition_Individual",
+     "FocusDoor_Individual",
+     "FocusTarget_Individual",
+     "UnFocus_Individual"
+    ]
+   ]
+  },
+  {
+   "name": "IndividualSwatSwapWithSubmenu",
+   "aliases": [],
+   "commandPages": [
+    [
+     "SwapWithAlpha*",
+     "SwapWithBeta*",
+     "SwapWithCharlie*",
+     "SwapWithDelta*"
+    ]
+   ]
+  }
+ ]
+}
