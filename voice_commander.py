@@ -238,7 +238,7 @@ def _load_faster(wcfg: dict, name: str):
 
 def load_model(cfg: dict, override: str | None = None):
     wcfg = cfg.get("whisper", {})
-    name = override or wcfg.get("model", "base.en")
+    name = override or wcfg.get("model", "tiny.en")
     engine = str(wcfg.get("engine", "auto")).lower()
     if engine in ("auto", "faster-whisper", "faster_whisper", "faster"):
         try:

@@ -18,7 +18,7 @@
     "noise_margin_end_db": 5.0
   },
   "whisper": {
-    "model": "base.en",
+    "model": "tiny.en",
     "fallback_model": "base",
     "engine": "auto",
     "compute_type": "int8",
